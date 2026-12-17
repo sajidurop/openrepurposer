@@ -1,0 +1,17 @@
+{
+  "name": "openrepurposer",
+  "version": "1.0.0",
+  "description": "OpenRepurposer: Repurpose one idea into reel script, carousel, stories and captions. In simple words: paste one post or idea; get a week of content in every format. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "content repurposer",
+    "one idea many posts",
+    "reel carousel story generator"
+  ]
+}
